@@ -1,0 +1,17 @@
+# Unreal Engine
+**/Binaries/
+**/DerivedDataCache/
+**/Intermediate/
+**/Saved/
+**/.vs/
+
+# Visual Studio
+.vscode/
+
+# Blender
+*.blend1
+*.blend2
+
+# Windows
+Thumbs.db
+Desktop.ini
