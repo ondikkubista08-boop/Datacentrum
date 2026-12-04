@@ -15,3 +15,11 @@
 # Windows
 Thumbs.db
 Desktop.ini
+
+**/Binaries/
+**/DerivedDataCache/
+**/Intermediate/
+**/Saved/
+**/Build/
+.vs/
+.vscode/
